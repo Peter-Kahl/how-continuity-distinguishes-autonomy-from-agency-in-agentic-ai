@@ -10,7 +10,7 @@ Published in *Discover Artificial Intelligence* 6(1), article 1187 (Springer Nat
 
 **Read the article at the journal:** [https://doi.org/10.1007/s44163-026-01675-5](https://doi.org/10.1007/s44163-026-01675-5)
 
-**Read the article here:** [s44163-026-01675-5](s44163-026-01675-5.pdf)
+**Read the article here:** [s44163-026-01675-5.pdf](s44163-026-01675-5.pdf)
 
 **Read the article at Lex et Ratio:** [https://www.lexetratio.com/assets/papers/s44163-026-01675-5.pdf](https://www.lexetratio.com/assets/papers/s44163-026-01675-5.pdf)
 
